@@ -14,5 +14,5 @@ jobs:
         run: |
           curl -X POST "https://noja-dzul.dzul1234.workers.dev" \
             -H "Content-Type: application/json" \
-            -H "x-master-key: master123" \
+            -H "x-master-key: dzul123" \
             -d '{"id": "admin", "updated_at": "'$(date -u +%Y-%m-%dT%H:%M:%SZ)'"}'
